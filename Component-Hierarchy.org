@@ -1,0 +1,22 @@
+React Component Hierarchy
+- General
+ - App
+  - NavBar
+  - MainPage (all other Components are rendered inside here)
+  - Footer
+
+MainPage
+- UserNav
+- UserNotification
+- UserIndex
+>> Landing page:
+ - UserTaskIndex > UserTaskItem > UserSubtaskItem
+>> Projects summary page:
+ - UserProjectIndex > UserProjectItem
+>> Calendar page:
+ - UserCalendar
+>> New Project page:
+ - NewProjectForm > NewTaskForm
+>> Project page:
+ - ProjectSummary > TaskSummary > SubtaskSummary
+
