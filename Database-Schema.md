@@ -12,7 +12,6 @@ email|	string|	not null, indexed, unique
 avatar_url|	string	
 job_title|	string	
 admin|	boolean|	default false
-owner|	boolean|	default false
 password-digest|	string|	not null
 session_token|	string|	not null, unique, indexed
 created_at|	datetime|	not null
