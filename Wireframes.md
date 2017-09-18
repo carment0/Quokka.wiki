@@ -7,7 +7,7 @@
 # New User
 ![](https://github.com/carment0/Quokka/blob/master/Quokkapng/3.%20Sign%20up.png)
 
-# Main page
+# Landing page
 - Task summary
 ![](https://github.com/carment0/Quokka/blob/master/Quokkapng/4.%20Task%20Summary.png)
 
