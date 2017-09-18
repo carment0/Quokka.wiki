@@ -2,26 +2,41 @@
 
 ## users
 GET /api/users - returns the user information for the User Search feature
+
 POST /api/users - sign up
 
 ## task
-GET /api/tasks - returns relevant chirps (filtered by data/params)
-GET /api/tasks/:id - returns chirp
-POST /api/task - creates a chirp
-PATCH /api/chirps/:id - edit a chirp
-DELETE /api/chirps/:id - remove a chirp
+GET /api/tasks - returns relevant tasks (filtered by data/params)
+
+GET /api/tasks/:id - returns task
+
+POST /api/task - creates a task
+
+PATCH /api/tasks/:id - edit a task
+
+DELETE /api/tasks/:id - remove a task
 
 ## project
-POST /api/likes - like a chirp
-DELETE /api/likes - unlike a chirp
-Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view. See Sample State.
 
-Frontend Routes
+GET /api/projects - returns relevant projects (filtered by data/params)
+
+GET /api/projects/:id - returns project
+
+POST /api/project - creates a project
+
+PATCH /api/projects/:id - edit a project
+
+DELETE /api/projects/:id - remove a project
+
+
+## Frontend Routes
 
 /login
+
 /signup
-/feed - chirp feed, homepage
+
+/feed - user task feed, homepage
+
+/project - creates a project
+
 /users/:userId - user profile
-/chirps/new - create a chirp
-/chirps/:chirpId - chirp show
-/chirps/:chirpId/edit - update a chirp
