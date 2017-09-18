@@ -1,4 +1,5 @@
-## Quokka is a project management application that allows user to create project, delegate tasks and manage timelines.
+## MVP List
+Quokka is a project management application that allows user to create project, delegate tasks and manage timelines.
 
 ### 1. New account creation, login, and guest/demo login
 
