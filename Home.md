@@ -1,5 +1,7 @@
 Welcome to the Quokka wiki!
 
+![](https://raw.githubusercontent.com/carment0/Quokka/master/Quokkapng/quokkalogo2.png)
+
 The happiest task management software you can bring around!
 
 [Component Hierarchy](https://github.com/carment0/Quokka/wiki/Component-Hierarchy)
