@@ -18,7 +18,8 @@ session_token|	string|	not null, unique, indexed
 created_at|	datetime|	not null
 updated_at|	datetime|	not null
 
-projects
+## projects
+
 |columns name | data type | details|
 |:-----------|------------:|:------------:|
 id|	integer|	not null, primary key
@@ -29,7 +30,7 @@ admin_id|	integer|	not null
 created_at|	datetime|	not null
 updated_at|	datetime|	not null
 
-Task
+## Task
 |columns name | data type | details|
 |:-----------|------------:|:------------:|
 id|	integer|	not null, primary key
@@ -40,7 +41,7 @@ project_id|	integer|	not null
 created_at|	datetime|	not null
 updated_at|	datetime|	not null
 
-Subtask
+## Subtask
 |columns name | data type | details|
 |:-----------|------------:|:------------:|
 id|	integer|	not null, primary key
@@ -54,26 +55,30 @@ updated_at|	datetime|	not null
 
 # Join Tables
 
-user_projects
-columns name	data type	details
-id	integer	not null, primary key
-user_id	integer	not null
-project_id	integer	not null
+## user_projects
+|columns name | data type | details|
+|:-----------|------------:|:------------:|
+id|	integer|	not null, primary key
+user_id|	integer|	not null
+project_id|	integer|	not null
 
-user_tasks
-columns name	data type	details
-id	integer	not null, primary key
-user_id	integer	not null
-task_id	integer	not null
+## user_tasks
+|columns name | data type | details|
+|:-----------|------------:|:------------:|
+id|	integer|	not null, primary key
+user_id|	integer|	not null
+task_id|	integer|	not null
 
-project_task
-columns name	data type	details
-id	integer	not null, primary key
-project_id	integer	not null
-task_id	integer	not null
+## project_task
+|columns name | data type | details|
+|:-----------|------------:|:------------:|
+id|	integer|	not null, primary key
+project_id|	integer|	not null
+task_id	integer|	not null
 
-task_subtask
-columns name	data type	details
-id	integer	not null, primary key
-task_id	integer	not null
-subtask_id	integer	not null
+## task_subtask
+|columns name | data type | details|
+|:-----------|------------:|:------------:|
+id|	integer|	not null, primary key
+task_id|	integer|	not null
+subtask_id|	integer|	not null
