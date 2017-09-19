@@ -17,7 +17,7 @@ session_token|	string|	not null, unique, indexed
 created_at|	datetime|	not null
 updated_at|	datetime|	not null
 
-## projects
+## project
 
 |columns name | data type | details|
 |:-----------|------------:|:------------:|
@@ -74,9 +74,3 @@ id|	integer|	not null, primary key
 project_id|	integer|	not null
 task_id	integer|	not null
 
-## task_subtask
-|columns name | data type | details|
-|:-----------|------------:|:------------:|
-id|	integer|	not null, primary key
-task_id|	integer|	not null
-subtask_id|	integer|	not null
